@@ -1,3 +1,5 @@
+- more doc adjustments (https://github.com/PDLPorters/pdl/issues/579)
+
 0.22 2026-12-27
 - doc improvements (#54) - thanks @HaraldJoerg
 - PDL::Doc now updated on installation
