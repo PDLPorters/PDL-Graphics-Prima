@@ -105,8 +105,6 @@ of data or lines, or perhaps shaded
 areas. If you think of your data as a function of a single variable, like a
 time series, you will likely use these plot types to visualize your data.
 
-=over
-
 =cut
 
 ###################################################
@@ -790,8 +788,6 @@ sub draw {
 
 In addition, there are many nicely named derivatives of ppair::Symbols. These
 give descriptive names to many common symbols and include:
-
-=over
 
 =head2 ppair::Sticks
 
@@ -1595,8 +1591,6 @@ sub draw {
 #                            Grid-based Plot Types                            #
 ###############################################################################
 
-=back
-
 =head2 Grid-based plot types
 
 Other plots focus on using color or grayscale to visualize data that is a
@@ -1604,8 +1598,6 @@ function of two variables. If you need to visualize the elements of a matrix,
 you will use these plot types. If would like to
 visualize an image and have already computed the RGB, HSV, or similar values,
 you should use pimage::Basic instead.
-
-=over
 
 =cut
 
@@ -1709,8 +1701,6 @@ sub get_colored_data {
 
 package PDL::Graphics::Prima::PlotType::Image;
 our @ISA = qw(PDL::Graphics::Prima::PlotType);
-
-=back
 
 =head2 Image-based Plot Types
 
@@ -1980,6 +1970,8 @@ sub compute_position {
 }
 
 =pod
+
+=back
 
 There are a number of annotation plot-types:
 
