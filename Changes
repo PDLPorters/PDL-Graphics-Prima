@@ -1,4 +1,5 @@
 - doc improvements (#54) - thanks @HaraldJoerg
+- PDL::Doc now updated on installation
 
 0.21 2024-04-22
 - demo now only loads Prima when run, reducing perldl problems
